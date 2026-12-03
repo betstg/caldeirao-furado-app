@@ -1,8 +1,20 @@
 [
  {
+  "f": "leaky",
+  "t": "Book Review: “Behind the Cloak: Race, Identity, and Harry Potter” released today",
+  "u": "https://www.the-leaky-cauldron.org/2026/12/02/book-review-behind-the-cloak-race-identity-and-harry-potter-released-today/",
+  "d": "2026-12-02"
+ },
+ {
   "f": "fz",
   "t": "HBO confirms two-episode ‘Harry Potter’ TV series premiere, releases new stills",
   "u": "https://www.harrypotterfanzone.com/hbo-confirms-two-episode-harry-potter-tv-series-premiere-releases-new-stills/",
+  "d": "2026-12-02"
+ },
+ {
+  "f": "caco",
+  "t": "CENAS INÉDITAS DA SÉRIE HARRY POTTER EM NOVO COMERCIAL!!!",
+  "v": "sYmwTC5Hjso",
   "d": "2026-12-02"
  },
  {
@@ -18,21 +30,9 @@
   "d": "2026-12-01"
  },
  {
-  "f": "hp",
-  "t": "The Land of the Lord High Tiger: Inkling Classic Back In Print for Christmas",
-  "u": "https://www.hogwartsprofessor.com/the-land-of-the-lord-high-tiger-inkling-classic-back-in-print-for-christmas/",
-  "d": "2026-12-01"
- },
- {
   "f": "mn",
   "t": "HBO Reveals a New Look at Hogwarts Castle as the Christmas Countdown Begins",
   "u": "https://mugglenet.com/2026/11/hbo-harry-potter-new-hogwarts-castle-25-days-of-hogwarts/",
-  "d": "2026-11-30"
- },
- {
-  "f": "hp",
-  "t": "Whence ‘Literary Alchemy’? Gilderoy Lockhart’s Research Rabbit Hole",
-  "u": "https://www.hogwartsprofessor.com/whence-literary-alchemy-gilderoy-lockharts-research-rabbit-hole/",
   "d": "2026-11-30"
  },
  {
@@ -60,12 +60,6 @@
   "d": "2026-11-25"
  },
  {
-  "f": "hp",
-  "t": "Sunrise on the Reaping: Nothing is Inevitable, Except for Events in a Prequel",
-  "u": "https://www.hogwartsprofessor.com/sunrise-on-the-reaping-nothing-is-inevitable-except-for-events-in-a-prequel/",
-  "d": "2026-11-25"
- },
- {
   "f": "caco",
   "t": "ANÁLISE NOVAS IMAGENS DA SÉRIE HARRY POTTER E MUITAS NOVIDADES!",
   "v": "A_D_y5oRfew",
@@ -88,12 +82,6 @@
   "t": "ESSA É A VARINHA DAS VARINHAS NA SÉRIE??? - Novos pôsteres! Análise.",
   "v": "AP2WfYFkihA",
   "d": "2026-11-19"
- },
- {
-  "f": "caco",
-  "t": "\"ESTRAGARAM O DUMBLEDORE NA SÉRIE HARRY POTTER\"... SERÁ?",
-  "v": "b3aRDofjoyM",
-  "d": "2026-11-18"
  },
  {
   "f": "leaky",
@@ -150,12 +138,6 @@
   "d": "2026-11-11"
  },
  {
-  "f": "hp",
-  "t": "The New HBO+ Driven Potter Mania: Did the Old One Ever End?",
-  "u": "https://www.hogwartsprofessor.com/the-new-hbo-driven-potter-mania-did-the-old-one-ever-end/",
-  "d": "2026-11-11"
- },
- {
   "f": "fz",
   "t": "HBO reveal three character posters for the ‘Harry Potter’ TV series",
   "u": "https://www.harrypotterfanzone.com/hbo-reveal-three-character-posters-from-the-harry-potter-tv-series/",
@@ -196,35 +178,5 @@
   "t": "Giant Chocolate Frog ‘escapes’ into London ahead of Harry Potter Shop Oxford St opening",
   "u": "https://www.the-leaky-cauldron.org/2026/10/28/giant-chocolate-frog-escapes-into-london-ahead-of-harry-potter-shop-oxford-st-opening/",
   "d": "2026-10-28"
- },
- {
-  "f": "leaky",
-  "t": "New Halloween features for Harry Potter Puzzles & Spells",
-  "u": "https://www.the-leaky-cauldron.org/2026/10/22/new-halloween-features-for-harry-potter-puzzles-spells/",
-  "d": "2026-10-22"
- },
- {
-  "f": "hp",
-  "t": "StrikeFans: Hallmarked Man Locations",
-  "u": "https://www.hogwartsprofessor.com/strikefans-hallmarked-man-locations/",
-  "d": "2026-10-13"
- },
- {
-  "f": "hp",
-  "t": "Rowling Writes “Really Sad Chapter;” Who Dies in Sleep Tight Evangeline?",
-  "u": "https://www.hogwartsprofessor.com/rowling-writes-really-sad-chapter-who-dies-in-sleep-tight-evangeline/",
-  "d": "2026-10-10"
- },
- {
-  "f": "hp",
-  "t": "The Christian Content of Harry Potter",
-  "u": "https://www.hogwartsprofessor.com/the-christian-content-of-harry-potter/",
-  "d": "2026-10-08"
- },
- {
-  "f": "hp",
-  "t": "The Hidden Cellar Beneath J. K. Rowling’s Childhood Home",
-  "u": "https://www.hogwartsprofessor.com/the-hidden-cellar-beneath-j-k-rowlings-childhood-home/",
-  "d": "2026-09-22"
  }
 ]
